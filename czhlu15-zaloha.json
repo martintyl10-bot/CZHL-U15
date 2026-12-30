@@ -1,0 +1,2721 @@
+{
+  "tournaments": [
+    {
+      "round": 1,
+      "code": "1A",
+      "host": "Severočeši",
+      "date": "20.12.2026",
+      "venue": "Tanvald, Sportovní 576, 46 841",
+      "teams": [
+        "Severočeši",
+        "TJ AŠ Mladá Boleslav",
+        "Středočeši",
+        "TJ Kobylisy",
+        "Lokomotiva Louny"
+      ],
+      "props": {
+        "adresa": "Tanvald, Sportovní 576, 46 841",
+        "parkovani": "Okolo haly v přilehlých ulicích, bezplatné. V hale zákaz lepení.",
+        "strava": "MAMA BUFET (sladké, slané, voda, káva, čaj), možnost objednání pizzy, obchod do 100 m.",
+        "ubytovani": "—",
+        "info": "—"
+      }
+    },
+    {
+      "round": 1,
+      "code": "1B",
+      "host": "TJ Chodov Praha",
+      "date": "20.12.2026",
+      "venue": "Praha Chodov, Mírové Hnutí 2137/7",
+      "teams": [
+        "TJ Chodov Praha",
+        "TJ Spartak Sezimovo Ústí",
+        "SK Žeravice/TJ Hranice",
+        "Jihočeši",
+        "Východočeši"
+      ],
+      "props": {
+        "adresa": "Praha Chodov, Mírové Hnutí 2137/7",
+        "parkovani": "Před halou je parkoviště, místa dost.",
+        "strava": "Restaurace přímo v hale, teplé jídlo a nápoje.",
+        "ubytovani": "—",
+        "info": "—"
+      }
+    },
+    {
+      "round": 1,
+      "code": "1C",
+      "host": "TJ Sokol Nové Veselí",
+      "date": "20.12.2026",
+      "venue": "Žďárská 356, 592 14 Nové Veselí",
+      "teams": [
+        "TJ Sokol Nové Veselí",
+        "SK Aktiv Olomouc",
+        "SKH Polanka nad Odrou",
+        "HBC Strakonice 1921",
+        "Házená Frýdek-Místek"
+      ],
+      "props": {
+        "adresa": "Žďárská 356, 592 14 Nové Veselí",
+        "parkovani": "Dle pokynů pořadatele.",
+        "strava": "Po celou dobu k dispozici bufet, nabídnuta možnost oběda.",
+        "ubytovani": "—",
+        "info": "Info obdrželi kontakty v mailu."
+      }
+    },
+    {
+      "round": 2,
+      "code": "2A",
+      "host": "TJ Spartak Sezimovo Ústí",
+      "date": "23.1.2027",
+      "venue": "Na Házené 696, 391 02 Sezimovo Ústí",
+      "teams": [
+        "TJ Spartak Sezimovo Ústí",
+        "Jihočeši",
+        "TJ Chodov Praha",
+        "TJ Sokol Nové Veselí",
+        "Lokomotiva Louny"
+      ],
+      "props": {}
+    },
+    {
+      "round": 2,
+      "code": "2B",
+      "host": "Východočeši",
+      "date": "24.1.2027",
+      "venue": "V Ráji 2766, 530 02 Pardubice, Dukla",
+      "teams": [
+        "Východočeši",
+        "Severočeši",
+        "TJ Kobylisy",
+        "TJ AŠ Mladá Boleslav",
+        "SK Aktiv Olomouc"
+      ],
+      "props": {}
+    },
+    {
+      "round": 2,
+      "code": "2C",
+      "host": "Středočeši",
+      "date": "24.4.2027",
+      "venue": "Golčův Jeníkov, Mírová 253, 58 282",
+      "teams": [
+        "Středočeši",
+        "SKH Polanka nad Odrou",
+        "Házená Frýdek-Místek",
+        "SK Žeravice/TJ Hranice",
+        "HBC Strakonice 1921"
+      ],
+      "props": {
+        "info": "Hraje se v dubnu."
+      }
+    },
+    {
+      "round": 3,
+      "code": "3A",
+      "host": "TJ Kobylisy",
+      "date": "21.2.2027",
+      "venue": "U Školské zahrady 430/9 Praha",
+      "teams": [
+        "TJ Kobylisy",
+        "TJ Chodov Praha",
+        "Severočeši",
+        "TJ Spartak Sezimovo Ústí",
+        "HBC Strakonice 1921"
+      ],
+      "props": {}
+    },
+    {
+      "round": 3,
+      "code": "3B",
+      "host": "Jihočeši",
+      "date": "20.2.–21.2.2027",
+      "venue": "Upřesnit místo/datum",
+      "teams": [
+        "Jihočeši",
+        "TJ Sokol Nové Veselí",
+        "Středočeši",
+        "TJ AŠ Mladá Boleslav",
+        "SK Aktiv Olomouc"
+      ],
+      "props": {}
+    },
+    {
+      "round": 3,
+      "code": "3C",
+      "host": "SK Žeravice/TJ Hranice",
+      "date": "20.2.2027",
+      "venue": "Přerov XII – Žeravice, U Stadionu 214/7",
+      "teams": [
+        "SK Žeravice/TJ Hranice",
+        "Házená Frýdek-Místek",
+        "SKH Polanka nad Odrou",
+        "Východočeši",
+        "Lokomotiva Louny"
+      ],
+      "props": {
+        "adresa": "U stadionu 214/7, Přerov XII - Žeravice, GPS: 49.4917942N, 17.3987500E",
+        "parkovani": "Parkování možné u haly.",
+        "strava": "Teplý oběd + bufet po celou dobu turnaje.",
+        "ubytovani": "Možnost ubytování až 2 týmů.",
+        "info": "—"
+      }
+    },
+    {
+      "round": 4,
+      "code": "4A",
+      "host": "HBC Strakonice 1921",
+      "date": "13.3.2027",
+      "venue": "Upřesnit místo",
+      "teams": [
+        "HBC Strakonice 1921",
+        "Lokomotiva Louny",
+        "Východočeši",
+        "Jihočeši",
+        "Středočeši"
+      ],
+      "props": {}
+    },
+    {
+      "round": 4,
+      "code": "4B",
+      "host": "SK Aktiv Olomouc",
+      "date": "13.3.2027",
+      "venue": "Upřesnit místo",
+      "teams": [
+        "SK Aktiv Olomouc",
+        "SK Žeravice/TJ Hranice",
+        "TJ Sokol Nové Veselí",
+        "Severočeši",
+        "TJ Kobylisy"
+      ],
+      "props": {}
+    },
+    {
+      "round": 4,
+      "code": "4C",
+      "host": "Házená Frýdek-Místek",
+      "date": "13.3.–14.3.2027",
+      "venue": "Upřesnit místo/datum",
+      "teams": [
+        "Házená Frýdek-Místek",
+        "SKH Polanka nad Odrou",
+        "TJ AŠ Mladá Boleslav",
+        "TJ Spartak Sezimovo Ústí",
+        "TJ Chodov Praha"
+      ],
+      "props": {}
+    },
+    {
+      "round": 5,
+      "code": "5A",
+      "host": "Lokomotiva Louny",
+      "date": "15.5.2027",
+      "venue": "Rybalkova 2673, 44001 Louny",
+      "teams": [
+        "Lokomotiva Louny",
+        "Středočeši",
+        "TJ Chodov Praha",
+        "TJ Spartak Sezimovo Ústí",
+        "SK Aktiv Olomouc"
+      ],
+      "props": {
+        "adresa": "Rybalkova 2673, 44001 Louny",
+        "parkovani": "Hala a okolí bez problémů.",
+        "strava": "Restaurace ve sportovní hale, možnost objednání oběda.",
+        "ubytovani": "Hala nemá ubytování, hotely/penziony v okolí.",
+        "info": "—"
+      }
+    },
+    {
+      "round": 5,
+      "code": "5B",
+      "host": "TJ AŠ Mladá Boleslav",
+      "date": "15.5.2027",
+      "venue": "U Stadionu 1322, Mladá Boleslav",
+      "teams": [
+        "TJ AŠ Mladá Boleslav",
+        "TJ Sokol Nové Veselí",
+        "Východočeši",
+        "SK Žeravice/TJ Hranice",
+        "HBC Strakonice 1921"
+      ],
+      "props": {}
+    },
+    {
+      "round": 5,
+      "code": "5C",
+      "host": "SKH Polanka nad Odrou",
+      "date": "15.5.2027",
+      "venue": "H. Salichové 1275/28A, Polanka nad Odrou",
+      "teams": [
+        "SKH Polanka nad Odrou",
+        "Házená Frýdek-Místek",
+        "Severočeši",
+        "Jihočeši",
+        "TJ Kobylisy"
+      ],
+      "props": {
+        "adresa": "Sportovní hala, H. Salichové 1275/28A, 725 25 Polanka nad Odrou",
+        "parkovani": "Parkoviště v okolí haly, kapacita cca 70 míst včetně autobusů.",
+        "strava": "V hale bufet, pizzeria 50 m od haly.",
+        "ubytovani": "Po dohodě v areálu ZŠ cca 100 m od haly.",
+        "info": "—"
+      }
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 1,
+      "time": "9:00",
+      "home": "Severočeši",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": 19,
+      "goalsAway": 25,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 2,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 2,
+      "time": "9:40",
+      "home": "Středočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": 17,
+      "goalsAway": 22,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 3,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 3,
+      "time": "10:20",
+      "home": "Lokomotiva Louny",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": 19,
+      "goalsAway": 27,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 4,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 4,
+      "time": "11:00",
+      "home": "Severočeši",
+      "away": "Středočeši",
+      "goalsHome": 22,
+      "goalsAway": 31,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 5,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ Kobylisy",
+      "away": "Lokomotiva Louny",
+      "goalsHome": 25,
+      "goalsAway": 16,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 6,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "Středočeši",
+      "goalsHome": 22,
+      "goalsAway": 23,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 7,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 7,
+      "time": "13:00",
+      "home": "Lokomotiva Louny",
+      "away": "Severočeši",
+      "goalsHome": 17,
+      "goalsAway": 28,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 8,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 8,
+      "time": "13:40",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "TJ Kobylisy",
+      "goalsHome": 16,
+      "goalsAway": 22,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 9,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 9,
+      "time": "14:20",
+      "home": "Středočeši",
+      "away": "Lokomotiva Louny",
+      "goalsHome": 38,
+      "goalsAway": 24,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 10,
+      "round": 1,
+      "code": "1A",
+      "tournament": "Turnaj 1A",
+      "order": 10,
+      "time": "15:00",
+      "home": "TJ Kobylisy",
+      "away": "Severočeši",
+      "goalsHome": 24,
+      "goalsAway": 19,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 11,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 1,
+      "time": "9:00",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "TJ Chodov Praha",
+      "goalsHome": 16,
+      "goalsAway": 18,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 12,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 2,
+      "time": "9:40",
+      "home": "Jihočeši",
+      "away": "Východočeši",
+      "goalsHome": 0,
+      "goalsAway": 10,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 13,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 3,
+      "time": "10:20",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": 22,
+      "goalsAway": 18,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 14,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 4,
+      "time": "11:00",
+      "home": "TJ Chodov Praha",
+      "away": "Jihočeši",
+      "goalsHome": 10,
+      "goalsAway": 0,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 15,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 5,
+      "time": "11:40",
+      "home": "Východočeši",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": 17,
+      "goalsAway": 33,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 16,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "Jihočeši",
+      "goalsHome": 10,
+      "goalsAway": 0,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 17,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 7,
+      "time": "13:00",
+      "home": "TJ Chodov Praha",
+      "away": "Východočeši",
+      "goalsHome": 19,
+      "goalsAway": 28,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 18,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 8,
+      "time": "13:40",
+      "home": "Jihočeši",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": 0,
+      "goalsAway": 10,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 19,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 9,
+      "time": "14:20",
+      "home": "Východočeši",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": 14,
+      "goalsAway": 23,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 20,
+      "round": 1,
+      "code": "1B",
+      "tournament": "Turnaj 1B",
+      "order": 10,
+      "time": "15:00",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "TJ Chodov Praha",
+      "goalsHome": 27,
+      "goalsAway": 15,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 21,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 1,
+      "time": "9:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": 20,
+      "goalsAway": 11,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 22,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 2,
+      "time": "9:40",
+      "home": "SKH Polanka nad Odrou",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": 20,
+      "goalsAway": 24,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 23,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 3,
+      "time": "10:20",
+      "home": "Házená Frýdek-Místek",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": 28,
+      "goalsAway": 24,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 24,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 4,
+      "time": "11:00",
+      "home": "SK Aktiv Olomouc",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": 14,
+      "goalsAway": 15,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 25,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 5,
+      "time": "11:40",
+      "home": "HBC Strakonice 1921",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": 23,
+      "goalsAway": 22,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 26,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": 22,
+      "goalsAway": 15,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 27,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 7,
+      "time": "13:00",
+      "home": "SK Aktiv Olomouc",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": 12,
+      "goalsAway": 21,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 28,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 8,
+      "time": "13:40",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": 16,
+      "goalsAway": 20,
+      "status": "Odehráno",
+      "counted": "NE"
+    },
+    {
+      "id": 29,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 9,
+      "time": "14:20",
+      "home": "HBC Strakonice 1921",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": 26,
+      "goalsAway": 23,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 30,
+      "round": 1,
+      "code": "1C",
+      "tournament": "Turnaj 1C",
+      "order": 10,
+      "time": "15:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": 23,
+      "goalsAway": 11,
+      "status": "Odehráno",
+      "counted": "ANO"
+    },
+    {
+      "id": 31,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 1,
+      "time": "9:00",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 32,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 2,
+      "time": "9:40",
+      "home": "TJ Chodov Praha",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 33,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 3,
+      "time": "10:20",
+      "home": "Lokomotiva Louny",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 34,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 4,
+      "time": "11:00",
+      "home": "Jihočeši",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 35,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 36,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 37,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 7,
+      "time": "13:00",
+      "home": "Jihočeši",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 38,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 8,
+      "time": "13:40",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 39,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 9,
+      "time": "14:20",
+      "home": "TJ Chodov Praha",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 40,
+      "round": 2,
+      "code": "2A",
+      "tournament": "Turnaj 2A",
+      "order": 10,
+      "time": "15:00",
+      "home": "Jihočeši",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 41,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 1,
+      "time": "9:00",
+      "home": "Východočeši",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 42,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 2,
+      "time": "9:40",
+      "home": "TJ Kobylisy",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 43,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 3,
+      "time": "10:20",
+      "home": "SK Aktiv Olomouc",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 44,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 4,
+      "time": "11:00",
+      "home": "Severočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 45,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 46,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 6,
+      "time": "12:20",
+      "home": "Východočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 47,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 7,
+      "time": "13:00",
+      "home": "Severočeši",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 48,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 8,
+      "time": "13:40",
+      "home": "Východočeši",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 49,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 9,
+      "time": "14:20",
+      "home": "TJ Kobylisy",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 50,
+      "round": 2,
+      "code": "2B",
+      "tournament": "Turnaj 2B",
+      "order": 10,
+      "time": "15:00",
+      "home": "Severočeši",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 51,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 1,
+      "time": "9:00",
+      "home": "Středočeši",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 52,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 2,
+      "time": "9:40",
+      "home": "Házená Frýdek-Místek",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 53,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 3,
+      "time": "10:20",
+      "home": "HBC Strakonice 1921",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 54,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 4,
+      "time": "11:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 55,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 5,
+      "time": "11:40",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 56,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 6,
+      "time": "12:20",
+      "home": "Středočeši",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 57,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 7,
+      "time": "13:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 58,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 8,
+      "time": "13:40",
+      "home": "Středočeši",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 59,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 9,
+      "time": "14:20",
+      "home": "Házená Frýdek-Místek",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 60,
+      "round": 2,
+      "code": "2C",
+      "tournament": "Turnaj 2C",
+      "order": 10,
+      "time": "15:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 61,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 1,
+      "time": "9:00",
+      "home": "TJ Kobylisy",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 62,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 2,
+      "time": "9:40",
+      "home": "Severočeši",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 63,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 3,
+      "time": "10:20",
+      "home": "HBC Strakonice 1921",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 64,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 4,
+      "time": "11:00",
+      "home": "TJ Chodov Praha",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 65,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 66,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ Kobylisy",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 67,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 7,
+      "time": "13:00",
+      "home": "TJ Chodov Praha",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 68,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 8,
+      "time": "13:40",
+      "home": "TJ Kobylisy",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 69,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 9,
+      "time": "14:20",
+      "home": "Severočeši",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 70,
+      "round": 3,
+      "code": "3A",
+      "tournament": "Turnaj 3A",
+      "order": 10,
+      "time": "15:00",
+      "home": "TJ Chodov Praha",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 71,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 1,
+      "time": "9:00",
+      "home": "Jihočeši",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 72,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 2,
+      "time": "9:40",
+      "home": "Středočeši",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 73,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 3,
+      "time": "10:20",
+      "home": "SK Aktiv Olomouc",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 74,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 4,
+      "time": "11:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 75,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 76,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 6,
+      "time": "12:20",
+      "home": "Jihočeši",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 77,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 7,
+      "time": "13:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 78,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 8,
+      "time": "13:40",
+      "home": "Jihočeši",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 79,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 9,
+      "time": "14:20",
+      "home": "Středočeši",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 80,
+      "round": 3,
+      "code": "3B",
+      "tournament": "Turnaj 3B",
+      "order": 10,
+      "time": "15:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 81,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 1,
+      "time": "9:00",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 82,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 2,
+      "time": "9:40",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 83,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 3,
+      "time": "10:20",
+      "home": "Lokomotiva Louny",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 84,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 4,
+      "time": "11:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 85,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 5,
+      "time": "11:40",
+      "home": "Východočeši",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 86,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 6,
+      "time": "12:20",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 87,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 7,
+      "time": "13:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 88,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 8,
+      "time": "13:40",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 89,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 9,
+      "time": "14:20",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 90,
+      "round": 3,
+      "code": "3C",
+      "tournament": "Turnaj 3C",
+      "order": 10,
+      "time": "15:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 91,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 1,
+      "time": "9:00",
+      "home": "HBC Strakonice 1921",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 92,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 2,
+      "time": "9:40",
+      "home": "Východočeši",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 93,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 3,
+      "time": "10:20",
+      "home": "Středočeši",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 94,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 4,
+      "time": "11:00",
+      "home": "Lokomotiva Louny",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 95,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 5,
+      "time": "11:40",
+      "home": "Jihočeši",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 96,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 6,
+      "time": "12:20",
+      "home": "HBC Strakonice 1921",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 97,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 7,
+      "time": "13:00",
+      "home": "Lokomotiva Louny",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 98,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 8,
+      "time": "13:40",
+      "home": "HBC Strakonice 1921",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 99,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 9,
+      "time": "14:20",
+      "home": "Východočeši",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 100,
+      "round": 4,
+      "code": "4A",
+      "tournament": "Turnaj 4A",
+      "order": 10,
+      "time": "15:00",
+      "home": "Lokomotiva Louny",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 101,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 1,
+      "time": "9:00",
+      "home": "SK Aktiv Olomouc",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 102,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 2,
+      "time": "9:40",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 103,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 3,
+      "time": "10:20",
+      "home": "TJ Kobylisy",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 104,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 4,
+      "time": "11:00",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 105,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 5,
+      "time": "11:40",
+      "home": "Severočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 106,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 6,
+      "time": "12:20",
+      "home": "SK Aktiv Olomouc",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 107,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 7,
+      "time": "13:00",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 108,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 8,
+      "time": "13:40",
+      "home": "SK Aktiv Olomouc",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 109,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 9,
+      "time": "14:20",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 110,
+      "round": 4,
+      "code": "4B",
+      "tournament": "Turnaj 4B",
+      "order": 10,
+      "time": "15:00",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 111,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 1,
+      "time": "9:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 112,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 2,
+      "time": "9:40",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 113,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 3,
+      "time": "10:20",
+      "home": "TJ Chodov Praha",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 114,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 4,
+      "time": "11:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 115,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 116,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 6,
+      "time": "12:20",
+      "home": "Házená Frýdek-Místek",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 117,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 7,
+      "time": "13:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 118,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 8,
+      "time": "13:40",
+      "home": "Házená Frýdek-Místek",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 119,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 9,
+      "time": "14:20",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 120,
+      "round": 4,
+      "code": "4C",
+      "tournament": "Turnaj 4C",
+      "order": 10,
+      "time": "15:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 121,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 1,
+      "time": "9:00",
+      "home": "Lokomotiva Louny",
+      "away": "Středočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 122,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 2,
+      "time": "9:40",
+      "home": "TJ Chodov Praha",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 123,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 3,
+      "time": "10:20",
+      "home": "SK Aktiv Olomouc",
+      "away": "Lokomotiva Louny",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 124,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 4,
+      "time": "11:00",
+      "home": "Středočeši",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 125,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 5,
+      "time": "11:40",
+      "home": "TJ Spartak Sezimovo Ústí",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 126,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 6,
+      "time": "12:20",
+      "home": "Lokomotiva Louny",
+      "away": "TJ Chodov Praha",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 127,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 7,
+      "time": "13:00",
+      "home": "Středočeši",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 128,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 8,
+      "time": "13:40",
+      "home": "Lokomotiva Louny",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 129,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 9,
+      "time": "14:20",
+      "home": "TJ Chodov Praha",
+      "away": "SK Aktiv Olomouc",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 130,
+      "round": 5,
+      "code": "5A",
+      "tournament": "Turnaj 5A",
+      "order": 10,
+      "time": "15:00",
+      "home": "Středočeši",
+      "away": "TJ Spartak Sezimovo Ústí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 131,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 1,
+      "time": "9:00",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "TJ Sokol Nové Veselí",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 132,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 2,
+      "time": "9:40",
+      "home": "Východočeši",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 133,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 3,
+      "time": "10:20",
+      "home": "HBC Strakonice 1921",
+      "away": "TJ AŠ Mladá Boleslav",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 134,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 4,
+      "time": "11:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 135,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 5,
+      "time": "11:40",
+      "home": "SK Žeravice/TJ Hranice",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 136,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 6,
+      "time": "12:20",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "Východočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 137,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 7,
+      "time": "13:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 138,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 8,
+      "time": "13:40",
+      "home": "TJ AŠ Mladá Boleslav",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 139,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 9,
+      "time": "14:20",
+      "home": "Východočeši",
+      "away": "HBC Strakonice 1921",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 140,
+      "round": 5,
+      "code": "5B",
+      "tournament": "Turnaj 5B",
+      "order": 10,
+      "time": "15:00",
+      "home": "TJ Sokol Nové Veselí",
+      "away": "SK Žeravice/TJ Hranice",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 141,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 1,
+      "time": "9:00",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Házená Frýdek-Místek",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 142,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 2,
+      "time": "9:40",
+      "home": "Severočeši",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 143,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 3,
+      "time": "10:20",
+      "home": "TJ Kobylisy",
+      "away": "SKH Polanka nad Odrou",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 144,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 4,
+      "time": "11:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 145,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 5,
+      "time": "11:40",
+      "home": "Jihočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 146,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 6,
+      "time": "12:20",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Severočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 147,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 7,
+      "time": "13:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 148,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 8,
+      "time": "13:40",
+      "home": "SKH Polanka nad Odrou",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    },
+    {
+      "id": 149,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 9,
+      "time": "14:20",
+      "home": "Severočeši",
+      "away": "TJ Kobylisy",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "NE"
+    },
+    {
+      "id": 150,
+      "round": 5,
+      "code": "5C",
+      "tournament": "Turnaj 5C",
+      "order": 10,
+      "time": "15:00",
+      "home": "Házená Frýdek-Místek",
+      "away": "Jihočeši",
+      "goalsHome": null,
+      "goalsAway": null,
+      "status": "Čeká",
+      "counted": "ANO"
+    }
+  ],
+  "contacts": [
+    {
+      "team": "Severočeši",
+      "club": "Liberec Handball / Handball Jablonec",
+      "people": [
+        {
+          "name": "Renata Hájková",
+          "tel": "604 856 273",
+          "email": "rencahajek@seznam.cz"
+        },
+        {
+          "name": "Martin Tyl",
+          "tel": "777 124 677",
+          "email": "martin.tyl10@gmail.com"
+        }
+      ]
+    },
+    {
+      "team": "TJ Chodov Praha",
+      "club": "TJ Chodov Praha",
+      "people": [
+        {
+          "name": "Ondřej Pleva",
+          "tel": "602 775 379",
+          "email": "ondplev@gmail.com"
+        },
+        {
+          "name": "Jan Šmahel",
+          "tel": "775 986 939",
+          "email": "starsizacichodov@gmail.com"
+        }
+      ]
+    },
+    {
+      "team": "TJ Sokol Nové Veselí",
+      "club": "TJ Sokol Nové Veselí",
+      "people": [
+        {
+          "name": "Ladislav Materna",
+          "tel": "607 133 553",
+          "email": "ladislav@materna.cz"
+        },
+        {
+          "name": "Martin Štohanzl",
+          "tel": "732 149 321",
+          "email": "martin.stohanzl@gmail.com"
+        }
+      ]
+    },
+    {
+      "team": "TJ Spartak Sezimovo Ústí",
+      "club": "TJ Spartak Sezimovo Ústí",
+      "people": [
+        {
+          "name": "Jiří Kupka",
+          "tel": "775 150 599",
+          "email": "jirikup@gmail.com"
+        }
+      ]
+    },
+    {
+      "team": "TJ AŠ Mladá Boleslav",
+      "club": "TJ AŠ Mladá Boleslav",
+      "people": [
+        {
+          "name": "Aleš Palo",
+          "tel": "605 750 336",
+          "email": "AlesPalo@seznam.cz"
+        },
+        {
+          "name": "Jana Klausová",
+          "tel": "773 180 113",
+          "email": "Jane.Klaus@seznam.cz"
+        }
+      ]
+    },
+    {
+      "team": "HBC Strakonice 1921",
+      "club": "HBC Strakonice 1921",
+      "people": [
+        {
+          "name": "Jiřina Zichová",
+          "tel": "604 746 714",
+          "email": "Jirazich@centrum.cz"
+        },
+        {
+          "name": "Šárka Němcová",
+          "tel": "",
+          "email": "burdova@email.cz"
+        },
+        {
+          "name": "Václav Machovec",
+          "tel": "737 596 040",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "team": "TJ Kobylisy",
+      "club": "TJ Kobylisy Handball",
+      "people": [
+        {
+          "name": "Robert Filip",
+          "tel": "720 594 993",
+          "email": "robert.bob.filip@gmail.com"
+        }
+      ]
+    },
+    {
+      "team": "Jihočeši",
+      "club": "Jihočeši ČB / Třeboň",
+      "people": [
+        {
+          "name": "Lukáš Baierling",
+          "tel": "723 007 028",
+          "email": "lukasbaierling@seznam.cz"
+        },
+        {
+          "name": "Jan Sedláček",
+          "tel": "774 726 700",
+          "email": "sedlis92@gmail.com"
+        },
+        {
+          "name": "Michal Kotvald",
+          "tel": "606 734 000",
+          "email": "m.kotvi@seznam.cz"
+        }
+      ]
+    },
+    {
+      "team": "SK Žeravice/TJ Hranice",
+      "club": "SK Žeravice / TJ Hranice",
+      "people": [
+        {
+          "name": "Ondřej Cupal",
+          "tel": "605 453 453",
+          "email": "hazena@skzeravice.cz"
+        },
+        {
+          "name": "Lucie Odstrčilová",
+          "tel": "723 394 438",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "team": "Středočeši",
+      "club": "Středočeši",
+      "people": [
+        {
+          "name": "Andrea Bašta",
+          "tel": "604 765 745",
+          "email": "basta@handball.cz"
+        },
+        {
+          "name": "Martin Prachař",
+          "tel": "",
+          "email": "prachar@handball.cz"
+        }
+      ]
+    },
+    {
+      "team": "SK Aktiv Olomouc",
+      "club": "SK Aktiv Olomouc",
+      "people": [
+        {
+          "name": "Petr Polášek",
+          "tel": "734 333 630",
+          "email": "sk@aktiv-olomouc.cz"
+        }
+      ]
+    },
+    {
+      "team": "SKH Polanka nad Odrou",
+      "club": "SKH Polanka nad Odrou",
+      "people": [
+        {
+          "name": "Tomáš Petruška",
+          "tel": "605 869 985",
+          "email": "tomas.petruska@seznam.cz"
+        },
+        {
+          "name": "Dominik Matěj",
+          "tel": "775 212 392",
+          "email": "dominik.matej@unicar.cz"
+        }
+      ]
+    },
+    {
+      "team": "Lokomotiva Louny",
+      "club": "Lokomotiva Louny",
+      "people": [
+        {
+          "name": "Václav Ševčík",
+          "tel": "602 521 620",
+          "email": "vaclav.sevcik@unilever.com"
+        }
+      ]
+    },
+    {
+      "team": "Východočeši",
+      "club": "1. HC Pardubice / TJ Sokol Chrudim",
+      "people": [
+        {
+          "name": "Teodor Culka",
+          "tel": "602 428 790",
+          "email": "teo.culka@gmail.com"
+        },
+        {
+          "name": "Petr Mikuláš",
+          "tel": "776 855 856",
+          "email": "mikulasovi@seznam.cz"
+        }
+      ]
+    },
+    {
+      "team": "Házená Frýdek-Místek",
+      "club": "Házená Frýdek-Místek",
+      "people": [
+        {
+          "name": "Jan Surovec",
+          "tel": "733 696 143",
+          "email": "jsurovec@centrum.cz"
+        },
+        {
+          "name": "Martin Hrachovec",
+          "tel": "731 215 851",
+          "email": "martin.hrachy@seznam.cz"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "title": "Turnajový zápis U15",
+      "category": "Zápisy",
+      "description": "Vzorový formulář pro evidenci výsledků a sestav.",
+      "fileType": "PDF",
+      "date": "20.12.2026",
+      "size": "Vzor",
+      "sourceType": "url",
+      "fileName": "turnajovy-zapis-u15.pdf",
+      "url": "./turnajovy-zapis-u15.pdf",
+      "dataUrl": null,
+      "isPlaceholder": true
+    }
+  ],
+  "rules": [
+    {
+      "num": 1,
+      "title": "Hlavní pravidlo",
+      "text": "Hraje se dle rozpisu soutěže Žákovské ligy 26/27, další pravidla dokument ŽL upřesňují nebo mění."
+    },
+    {
+      "num": 2,
+      "title": "Hrací doba",
+      "text": "2 × 15 min (původně 2 × 18 min)."
+    },
+    {
+      "num": 3,
+      "title": "Velikost míče",
+      "text": "Výhradně vel. 2 Molten H2D5000-BW (d60 PRO), přísný zákaz používání lepidla."
+    },
+    {
+      "num": 4,
+      "title": "Rozhodčí",
+      "text": "Z důvodu zkrácené hrací doby je výplata rozhodčím 300 Kč za utkání. Nasazení organizuje pořadatel turnaje."
+    },
+    {
+      "num": 5,
+      "title": "Startovné",
+      "text": "Bez startovného, každý organizuje a pořádá turnaj a zodpovídá za výplatu rozhodčím."
+    },
+    {
+      "num": 6,
+      "title": "Hráči (věk, registrace)",
+      "text": "Pro ročníky 2012, 2013 a mladší. Bez registrace."
+    },
+    {
+      "num": 7,
+      "title": "Zdravotní prohlídky",
+      "text": "Hráči musí mít zdravotní prohlídku, na zodpovědnosti klubů."
+    },
+    {
+      "num": 8,
+      "title": "Tým",
+      "text": "Může být složen z více klubů (soupiska / zápis)."
+    }
+  ],
+  "creds": {
+    "1A": {
+      "user": "Sever",
+      "pass": "Tanvald"
+    },
+    "1B": {
+      "user": "Chodov",
+      "pass": "Praha1B"
+    },
+    "1C": {
+      "user": "Veseli",
+      "pass": "NoveVeseli"
+    },
+    "2A": {
+      "user": "Sezimovo",
+      "pass": "Usti2A"
+    },
+    "2B": {
+      "user": "Vychod",
+      "pass": "Pardubice"
+    },
+    "2C": {
+      "user": "Stred",
+      "pass": "Jenikov"
+    },
+    "3A": {
+      "user": "Kobylisy",
+      "pass": "Praha3A"
+    },
+    "3B": {
+      "user": "Jih",
+      "pass": "Budejovice"
+    },
+    "3C": {
+      "user": "Zeravice",
+      "pass": "Prerov"
+    },
+    "4A": {
+      "user": "Strakonice",
+      "pass": "Strakonice4A"
+    },
+    "4B": {
+      "user": "Olomouc",
+      "pass": "Aktiv4B"
+    },
+    "4C": {
+      "user": "Frydek",
+      "pass": "Mistek4C"
+    },
+    "5A": {
+      "user": "Louny",
+      "pass": "Louny5A"
+    },
+    "5B": {
+      "user": "Boleslav",
+      "pass": "MB5B"
+    },
+    "5C": {
+      "user": "Polanka",
+      "pass": "Polanka5C"
+    }
+  }
+}
