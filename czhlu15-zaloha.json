@@ -129,8 +129,8 @@
       "round": 3,
       "code": "3B",
       "host": "Jihočeši",
-      "date": "20.2.–21.2.2027",
-      "venue": "Upřesnit místo/datum",
+      "date": "20.2.2027",
+      "venue": "Třebízského 1, České Budějovice (TJ Lokomotiva České Budějovice)",
       "teams": [
         "Jihočeši",
         "TJ Sokol Nové Veselí",
@@ -138,7 +138,10 @@
         "TJ AŠ Mladá Boleslav",
         "SK Aktiv Olomouc"
       ],
-      "props": {}
+      "props": {
+        "adresa": "Třebízského 1, České Budějovice ",
+        "parkovani": "TJ Lokomotiva České Budějovice"
+      }
     },
     {
       "round": 3,
@@ -166,7 +169,7 @@
       "code": "4A",
       "host": "HBC Strakonice 1921",
       "date": "13.3.2027",
-      "venue": "Upřesnit místo",
+      "venue": "Dudák aréna - Mírová 108, Strakonice.",
       "teams": [
         "HBC Strakonice 1921",
         "Lokomotiva Louny",
@@ -174,14 +177,17 @@
         "Jihočeši",
         "Středočeši"
       ],
-      "props": {}
+      "props": {
+        "parkovani": "Dudák aréna",
+        "adresa": "Mírová 108, Strakonice."
+      }
     },
     {
       "round": 4,
       "code": "4B",
       "host": "SK Aktiv Olomouc",
       "date": "13.3.2027",
-      "venue": "Upřesnit místo",
+      "venue": "U stadionu 1357/6a, 77900 Olomouc - Nová Ulice,",
       "teams": [
         "SK Aktiv Olomouc",
         "SK Žeravice/TJ Hranice",
@@ -189,14 +195,17 @@
         "Severočeši",
         "TJ Kobylisy"
       ],
-      "props": {}
+      "props": {
+        "parkovani": "Olomouc Hala DHK Zora Olomouc",
+        "adresa": " U stadionu 1357/6a, 77900 Olomouc - Nová Ulice, "
+      }
     },
     {
       "round": 4,
       "code": "4C",
       "host": "Házená Frýdek-Místek",
-      "date": "13.3.–14.3.2027",
-      "venue": "Upřesnit místo/datum",
+      "date": "18.4.2027 - Hraje se v Dubnu",
+      "venue": "Pionýrů 2069, 738 01 Frýdek-Místek",
       "teams": [
         "Házená Frýdek-Místek",
         "SKH Polanka nad Odrou",
@@ -204,7 +213,9 @@
         "TJ Spartak Sezimovo Ústí",
         "TJ Chodov Praha"
       ],
-      "props": {}
+      "props": {
+        "adresa": "Pionýrů 2069, 738 01 Frýdek-Místek"
+      }
     },
     {
       "round": 5,
